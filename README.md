@@ -10,7 +10,7 @@ I work where AI meets security: finding weaknesses in AI systems, and building A
 |---|---|
 | [**PSX Control Tower**](https://github.com/ShariqueBaig/psx-control-tower) ([live demo](https://shariquebaig-psx-control-tower-apphome-dnodpp.streamlit.app/)) | AI agents that draft but never decide. Blocks a hidden prompt injection and detects log tampering |
 | [**SecureCode-FL**](https://github.com/ShariqueBaig/SecureCode-FL) | Finding vulnerable code with federated learning, so organisations never share their source. Accepted at ICICT 2027, London |
-| [**MedAssist**](https://github.com/ShariqueBaig/Zetsol-Internship) | Telemedicine in English and Urdu, with video calls. I rebuilt my own internship project and [documented the security holes I fixed](https://github.com/ShariqueBaig/Zetsol-Internship/blob/main/docs/SECURITY.md) |
+| [**MedAssist**](https://github.com/ShariqueBaig/Zetsol-Internship) ([live demo](https://medassist-sharique.azurewebsites.net)) | Telemedicine in English and Urdu, with video calls. I rebuilt my own internship project and [documented the security holes I fixed](https://github.com/ShariqueBaig/Zetsol-Internship/blob/main/docs/SECURITY.md) |
 | [**Six Lines vs the Black Box**](https://github.com/ShariqueBaig/xai-credit-surrogate) ([site](https://shariquebaig.github.io/xai-credit-surrogate/)) | Explaining a 4,441-tree credit model with a 6-line scorecard |
 
 ## Experience
