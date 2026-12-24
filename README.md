@@ -1,61 +1,31 @@
-# Hi, I'm Sharique Baig 👋
-### 🛡️ Cybersecurity Professional | 🏗️ Secure Software Developer
-**Penetration Tester & CS Student @ IBA Karachi**
+# Sharique Baig
 
-*My specialty is in offensive security, breaking systems to uncover vulnerabilities and building robust, security-hardened applications from the ground up.*
+I work where AI meets security: finding weaknesses in AI systems, and building AI that can be trusted with real work. Final-year Computer Science student at IBA Karachi, graduating June 2027.
 
-### 👨‍💻 sharique@kali:~$ whoami
-> **Cybersecurity Specialist:** Focused on vulnerability research and offensive security, complemented by a strong background in secure software engineering.
+**Looking for:** AI engineer and cybersecurity roles.
 
----
+## Selected work
 
-### 📂 sharique@kali:~$ cat profile.json
-```json
-{
-  "name": "Sharique Baig",
-  "role": "Offensive Security Specialist & Secure Developer",
-  "philosophy": "Infiltrate, Analyze, Secure",
-  "current_pursuit": "ISC2 Certified in Cybersecurity (CC)",
-  "education": "BS Computer Science - IBA Karachi",
-  "interests": ["WebApp Pentesting", "Secure SDLC", "AI Security", "Embedded Systems"],
-  "achievements": [
-    "Google Cybersecurity Professional+",
-    "2nd Position - Line Following Robot (Probattle 2026)",
-    "Module Head of Robotics @ Probattle"
-  ]
-}
-```
+| Project | What it is |
+|---|---|
+| [**PSX Control Tower**](https://github.com/ShariqueBaig/psx-control-tower) ([live demo](https://shariquebaig-psx-control-tower-apphome-dnodpp.streamlit.app/)) | AI agents that draft but never decide. Blocks a hidden prompt injection and detects log tampering |
+| [**SecureCode-FL**](https://github.com/ShariqueBaig/SecureCode-FL) | Finding vulnerable code with federated learning, so organisations never share their source. Accepted at ICICT 2027, London |
+| [**MedAssist**](https://github.com/ShariqueBaig/Zetsol-Internship) | Telemedicine in English and Urdu, with video calls. I rebuilt my own internship project and [documented the security holes I fixed](https://github.com/ShariqueBaig/Zetsol-Internship/blob/main/docs/SECURITY.md) |
+| [**Six Lines vs the Black Box**](https://github.com/ShariqueBaig/xai-credit-surrogate) ([site](https://shariquebaig.github.io/xai-credit-surrogate/)) | Explaining a 4,441-tree credit model with a 6-line scorecard |
 
-### 🔧 sharique@kali:~$ ./display_tools.sh --active
-<p align="left">
-  <img src="https://img.shields.io/badge/Kali-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali" />
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=portswigger&logoColor=white" alt="Burp Suite" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-</p>
+## Experience
 
-- **Offensive:** `Burp Suite Pro`, `SQLMap`, `Nmap`, `ffuf`, `OWASP ZAP`, `Metasploit`
-- **Languages:** `Python`, `JavaScript`, `C++`, `Bash`, `SQL`
-- **Methods:** `OWASP Top 10`, `WSTG`, `CVSS v3.1`, `Zero Trust`
+- **Application Security Intern**, Securiti.ai, 2026
+- **Governance, Risk and Compliance Intern**, National CERT Pakistan, 2026. Also wrote a capture-the-flag challenge used on its cyber range
+- **Machine Learning Intern**, Tech Horizon, 2025
 
----
+**Awards:** 1st place, Ready to Race (university category), National Engineering Robotics Contest 2026
 
-### 📊 sharique@kali:~$ ./fetch_github_stats.py
-<p align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ShariqueBaig&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShariqueBaig&layout=compact&theme=tokyonight&hide_border=true" alt="Top Langs" width="48%" />
-</p>
+## Tools
 
-> [!NOTE]
-> *If the cards above are not loading, the external stats server is temporarily down. My profile and skills are still perfectly visible below!*
+**Security:** Burp Suite, Nmap, SQLMap, ffuf, OWASP ZAP, Metasploit, OWASP Top 10, CVSS
+**AI and software:** Python, TensorFlow, LightGBM, LLM APIs, JavaScript, Node.js, C++, SQL
 
----
+## Contact
 
-### 📬 sharique@kali:~$ finger sharique
-- **Email:** [shariquebaig0@gmail.com](mailto:shariquebaig0@gmail.com)
-- **LinkedIn:** [linkedin.com/in/shariquebaig](https://linkedin.com/in/shariquebaig)
-- **Portfolio:** [shariquebaig.github.io/Cyber-Portfolio](https://shariquebaig.github.io/Cyber-Portfolio/)
-
----
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ShariqueBaig&color=00d4ff&style=flat-square&label=LEVEL+ACCESSES" alt="ShariqueBaig" />
-</p>
+[shariquebaig.com](https://shariquebaig.com) · [LinkedIn](https://linkedin.com/in/shariquebaig) · [shariquebaig0@gmail.com](mailto:shariquebaig0@gmail.com)
